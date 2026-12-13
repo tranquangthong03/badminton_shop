@@ -1,0 +1,47 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python / Virtualenv / Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.Python
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Uploads & Local DB Data
+backend/uploads/*
+!backend/uploads/.gitkeep
+pgdata/
+*.db
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Frontend (khi thêm FE sau này)
+node_modules/
+frontend/dist/
+.vite/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
